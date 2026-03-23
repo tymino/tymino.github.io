@@ -1,0 +1,66 @@
+:root {
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #1a1a1a;
+}
+
+#canvas {
+  position: relative;
+  background: #2d2d2d;
+  border: 2px solid #444;
+  border-radius: 8px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+.rainbow-text {
+  position: absolute;
+  top: 40vh;
+  width: 100%;
+  text-align: center;
+  user-select: none;
+}
+
+.rainbow-text--anim-huerotate {
+  background: linear-gradient(90deg, #0ff, orange);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: huerotate 30s linear infinite;
+  -webkit-animation: huerotate 30s linear infinite;
+  z-index: 5;
+}
+
+.rainbow-text h2 {
+  font-size: 2.2rem;
+}
+
+.rainbow-text p {
+  font-size: 1.2rem;
+}
+
+@keyframes huerotate {
+  0% {
+    -webkit-filter: hue-rotate(0deg);
+    filter: hue-rotate(0deg);
+  }
+  to {
+    -webkit-filter: hue-rotate(1turn);
+    filter: hue-rotate(1turn);
+  }
+}
